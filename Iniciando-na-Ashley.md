@@ -43,6 +43,9 @@ _Para se iniciar no RPG, você terá que usar o comando [ash rpg](https://github
 * Como eu faço para trocar a classe do meu personagem ?
 > Se você quiser trocar a sua classe, por arrependimento e etc, você poderá usar o comando [ash rpg](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-rpg) para se reconfigurar.  
 **OBS:** O level do seu personagem será resetado, **mas** se você quiser voltar para sua classe antiga, o seu level antigo retornará.
+* Como funciona os equipamentos e as suas raridades ?
+> Cada equipamento possui sua respectiva classe e raridade que poderá utiliza-lo. A raridade possui uma limitação de level para ser utilizado.
+
 * O que é uma summon box `raridade` - consumable ? Como faço para usa-la ?
 > A summon box é um consumível utilizado para obter uma box da mesma raridade. Para usar, você terá que equipar com o comando [ash e i], ao equipar basta utilizar o comando [ash box buy] que você terá a escolha de usar ou não usar o consumível.
 * Como eu faço para conseguir itens que não estão no [ash craft] ?
