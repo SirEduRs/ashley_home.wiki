@@ -34,7 +34,7 @@ _Para se iniciar no RPG, você terá que usar o comando [ash rpg](https://github
 ## Dúvidas Frequentes no RPG ❓
 
 * Como faço para conseguir uma armadura ou arma para o meu personagem ?
-> Para conseguir armaduras, você poderá conseguir criando elas com o [ash craft](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-craft-item) e tirando o selamento delas com o [ash liberar](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-liberar-item-selado). As armas você consegue ao final de suas batalhas aleatoriamente, ou seja, tem chance de você conseguir uma arma após uma batalha com um monstro. Ou você pode conseguir comprando nas lojinhas de outros usuários usando o [ash merchant](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-merchant).
+> Para conseguir armaduras, você poderá conseguir criando elas com o [ash craft] e tirando o selamento delas com o [ash liberar](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-liberar-item-selado). As armas você consegue ao final de suas batalhas aleatoriamente, ou seja, tem chance de você conseguir uma arma após uma batalha com um monstro. Ou você pode conseguir comprando nas lojinhas de outros usuários usando o [ash merchant](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-merchant).
 * O que acontece quando eu completo todos os meus artefatos no `ash profile` ?
 > Quando você completa todos os artefatos no seu perfil, você ganhará 20 Blessed Ethernyas, que você poderá utilizar para comprar itens ou até mesmo um Vip Member ou u Vip Guild.
 * Quando eu uso o comando `ash melted` diz que eu preciso ter no minimo 3 artefatos, isso é um bug ?
@@ -43,5 +43,6 @@ _Para se iniciar no RPG, você terá que usar o comando [ash rpg](https://github
 * Como eu faço para trocar a classe do meu personagem ?
 > Se você quiser trocar a sua classe, por arrependimento e etc, você poderá usar o comando [ash rpg](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-rpg) para se reconfigurar.  
 **OBS:** O level do seu personagem será resetado, **mas** se você quiser voltar para sua classe antiga, o seu level antigo retornará.
+* Como eu faço para conseguir itens que não estão no [ash craft] ?
 
-
+[ash craft]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-craft-item
