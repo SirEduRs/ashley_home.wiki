@@ -44,5 +44,8 @@ _Para se iniciar no RPG, você terá que usar o comando [ash rpg](https://github
 > Se você quiser trocar a sua classe, por arrependimento e etc, você poderá usar o comando [ash rpg](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-rpg) para se reconfigurar.  
 **OBS:** O level do seu personagem será resetado, **mas** se você quiser voltar para sua classe antiga, o seu level antigo retornará.
 * Como eu faço para conseguir itens que não estão no [ash craft] ?
+> Algum dos itens que são necessários para criar outros, não estão no [ash recipe]. **Mas** para adquirir eles, você terá que esvaziar sua box com o comando [ash box booster].
 
 [ash craft]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-craft-item
+[ash box booster]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box-booster-1-5
+[ash recipe]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-recipe-page
