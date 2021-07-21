@@ -51,7 +51,7 @@ _Para se iniciar no RPG, você terá que usar o comando [ash rpg](https://github
 
 > Aqui uma tabela que mostra as raridades e seus respectivos leveis:
 
-> <img src="https://i.imgur.com/36ylAGy.png" style="border:20px solid;border-radius:50px;" height="300" width="700">
+> <img src="https://i.imgur.com/v07ODUI.png" style="border:20px solid;border-radius:50px;" height="300" width="700">
 
 
 * O que é uma summon box `raridade` - consumable ? Como faço para usa-la ?
