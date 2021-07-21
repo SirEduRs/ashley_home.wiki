@@ -46,7 +46,12 @@ _Para se iniciar no RPG, você terá que usar o comando [ash rpg](https://github
 * Como funciona os equipamentos e as suas raridades ?
 > Cada equipamento possui sua respectiva classe que irá poder usar-lo e também a sua raridade que determinado level poderá usar-lo. Exemplo:   
 
-<img src="https://i.imgur.com/p7Vcb3w.png" style="border:20px solid;border-radius:50px;" height="300" width="700">
+<img src="https://i.imgur.com/p7Vcb3w.png" style="border:20px solid;border-radius:50px;" height="300" width="700">   
+
+
+> Aqui uma tabela que mostra as raridades e seus respectivos leveis:
+
+> <img src="https://i.imgur.com/36ylAGy.png" style="border:20px solid;border-radius:50px;" height="300" width="700">
 
 
 * O que é uma summon box `raridade` - consumable ? Como faço para usa-la ?
