@@ -62,9 +62,11 @@ _Para se iniciar no RPG, você terá que usar o comando [ash rpg](https://github
 > Algum dos itens que são necessários para criar outros, não estão no [ash recipe]. **Mas** para adquirir eles, você terá que esvaziar sua box com o comando [ash box booster].
 > * Mas o que é uma box ?   
 > A box é uma caixa com vários pacotes de itens misteriosos. Para ver as informações da sua box, use o comando [ash box].  
+> 
 > ![ash box](https://i.imgur.com/6inEsQJ.gif)
 > * Como faço para adquirir uma box ?   
 > Para adquirir uma box, você precisará comprar usando o comando [ash box buy]. E para usá-la, basta usar o comando [ash box booster].   
+> 
 > ![ash box buy](https://i.imgur.com/x0v5hoZ.gif)   
 > **OBS:** Existe itens que não podem ser obtidos pelo [ash craft] ou [ash box booster] !
 
