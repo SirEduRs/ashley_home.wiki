@@ -22,13 +22,16 @@ _Para se iniciar no RPG, você terá que usar o comando [ash rpg](https://github
 > * Warlock  
 
 ### Tá e agora que me iniciei, o que eu devo fazer ? quais são os objetivos ❓
-> Agora, você terá que evoluir no RPG, mas como ?
+Agora, você terá que evoluir no RPG, mas como ?
 > * Você terá que batalhar contra monstros usando o [ash batalha](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-batalha) ou o [ash wave](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-wave) para ganhar exp.   
 > _OBS: O `ash wave` precisa ter level 26 para cima no RPG, para verificar seu level, só usar o comando [ash skill](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-skill-men%C3%A7%C3%A3o)._
 > * Lutar contra chefões usando o comando [ash boss](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-boss).
 > * Criar equipamentos que dará mais status ao seu personagem e te deixará muito mais poderoso.
 > * Criar encantamentos que deixará seus equipamentos mais poderosismos do que nunca com o comando [ash criar](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-criar).
 > * Batalhe contra os próprios usuários da Ashley, usando o [ash pvp](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-pvp).
+### Como faço para craftar uma armadura ?
+>  1° Passo:
+
 ***
 
 ## Dúvidas Frequentes no RPG ❓
@@ -76,3 +79,4 @@ _Para se iniciar no RPG, você terá que usar o comando [ash rpg](https://github
 [ash box buy]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box
 [ash box booster]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box-booster-1-5
 [ash recipe]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-recipe-page
+[ash wiki]: https://github.com/D3NKYT0/ashley_home/wiki/Comandos#ash-wiki-item-ou-equipamento
