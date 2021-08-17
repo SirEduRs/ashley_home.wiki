@@ -33,7 +33,12 @@ Agora, você terá que evoluir no RPG, mas como ?
 1° Passo:
 > Escolha a armadura que você deseja criar (Você pode ver as armaduras disponíveis para craft no [ash recipe]).   
 > _OBS: NÃO ESQUEÇA DE OLHAR SE A ARMADURA PERTENCE A SUA CLASSE ! (Você pode ver pelo [ash wiki])._   
-> ![ashcraft1](https://i.imgur.com/GfMpm3Q.gif)
+> ![ashcraft1](https://i.imgur.com/GfMpm3Q.gif)  
+ 
+2° Passo:
+> Crie a armadura usando [ash craft]. Caso você não tenha os itens suficientes para criar, basta criar-los também usando o [ash craft].   
+> _OBS: Alguns itens não estão disponiveis no [ash craft], então para consegui-los, terá que abrir uma box usando [ash box booster]._   
+> ![ash craft2](https://i.imgur.com/363DFPH.gif)
 
 ***
 
