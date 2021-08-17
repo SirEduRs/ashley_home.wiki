@@ -41,7 +41,12 @@ Agora, você terá que evoluir no RPG, mas como ?
 > ![ash craft2](https://i.imgur.com/363DFPH.gif)   
 
 3° Passo (Liberando o selamento [1/3]):
-> 
+> Agora que você criou sua armadura, você precisará liberar selamento dela para poder equipa-la. Mas para isso, é necessário 2 itens essenciais: Melted Artifact e Unselead Stone. (Caso tenha alguma dúvida sobre os itens use [ash wiki].)   
+> Para conseguir a Unselead Stone, basta usar o comando [ash stone].
+> ![ash stone](https://i.imgur.com/TGCLPs0.gif)   
+
+4° Passo (Liberando o selamento [2/3])
+> Para conseguir o Melted Artifact, basta usar o comando [ash melted]. Você precisará de 3 artefatos repetidos para
 ***
 
 ## Dúvidas Frequentes no RPG ❓
@@ -85,6 +90,7 @@ Agora, você terá que evoluir no RPG, mas como ?
 
 [ash craft]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-craft-item
 [ash e i]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-equip-item-item
+[ash stone]: https://github.com/D3NKYT0/ashley_home/wiki/Comandos#ash-stone-123
 [ash box]: https://github.com/D3NKYT0/ashley_home/wiki/Comandos#ash-box
 [ash box buy]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box
 [ash box booster]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box-booster-1-5
