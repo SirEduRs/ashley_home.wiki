@@ -46,7 +46,8 @@ Agora, você terá que evoluir no RPG, mas como ?
 > ![ash stone](https://i.imgur.com/TGCLPs0.gif)   
 
 4° Passo (Liberando o selamento [2/3])
-> Para conseguir o Melted Artifact, basta usar o comando [ash melted]. Você precisará de 3 artefatos repetidos para
+> Para conseguir o Melted Artifact, basta usar o comando [ash melted]. Você precisará de 3 artefatos repetidos para realizar esse processo.   
+> ![ash melted](https://i.imgur.com/SUeDZyc.gif)
 ***
 
 ## Dúvidas Frequentes no RPG ❓
@@ -94,5 +95,6 @@ Agora, você terá que evoluir no RPG, mas como ?
 [ash box]: https://github.com/D3NKYT0/ashley_home/wiki/Comandos#ash-box
 [ash box buy]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box
 [ash box booster]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box-booster-1-5
+[ash melted]: https://github.com/D3NKYT0/ashley_home/wiki/Comandos#ash-melted
 [ash recipe]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-recipe-page
 [ash wiki]: https://github.com/D3NKYT0/ashley_home/wiki/Comandos#ash-wiki-item-ou-equipamento
