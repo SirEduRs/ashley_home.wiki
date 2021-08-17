@@ -48,6 +48,10 @@ Agora, você terá que evoluir no RPG, mas como ?
 4° Passo (Liberando o selamento [2/3])
 > Para conseguir o Melted Artifact, basta usar o comando [ash melted]. Você precisará de 3 artefatos repetidos para realizar esse processo.   
 > ![ash melted](https://i.imgur.com/SUeDZyc.gif)
+
+5° Passo Final (Liberando o selamento [3/3])
+> Agora, basta você retirar o selamento da sua armadura usando o comando [ash liberar].
+> ![ash liberar]
 ***
 
 ## Dúvidas Frequentes no RPG ❓
@@ -96,5 +100,6 @@ Agora, você terá que evoluir no RPG, mas como ?
 [ash box buy]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box
 [ash box booster]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box-booster-1-5
 [ash melted]: https://github.com/D3NKYT0/ashley_home/wiki/Comandos#ash-melted
+[ash liberar]: https://github.com/D3NKYT0/ashley_home/wiki/Comandos#ash-liberar-item-selado
 [ash recipe]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-recipe-page
 [ash wiki]: https://github.com/D3NKYT0/ashley_home/wiki/Comandos#ash-wiki-item-ou-equipamento
