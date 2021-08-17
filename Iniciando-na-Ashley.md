@@ -30,7 +30,10 @@ Agora, você terá que evoluir no RPG, mas como ?
 > * Criar encantamentos que deixará seus equipamentos mais poderosismos do que nunca com o comando [ash criar](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-criar).
 > * Batalhe contra os próprios usuários da Ashley, usando o [ash pvp](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-pvp).
 ### Como faço para craftar uma armadura ?
->  1° Passo:
+1° Passo:
+> Escolha a armadura que você deseja criar (Você pode ver as armaduras disponíveis para craft no [ash recipe]).   
+> _OBS: NÃO ESQUEÇA DE OLHAR SE A ARMADURA PERTENCE A SUA CLASSE ! (Você pode ver pelo [ash wiki])._   
+> ![ashcraft1](https://i.imgur.com/GfMpm3Q.gif)
 
 ***
 
