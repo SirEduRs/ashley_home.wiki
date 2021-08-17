@@ -51,7 +51,9 @@ Agora, você terá que evoluir no RPG, mas como ?
 
 5° Passo Final (Liberando o selamento [3/3])
 > Agora, basta você retirar o selamento da sua armadura usando o comando [ash liberar].
-> ![ash liberar]
+> ![ash liberar](https://i.imgur.com/Cjoef3N.gif)
+
+Pronto, agora só basta equipar a armadura com o comando [ash equip item](https://github.com/D3NKYT0/ashley_home/wiki/Comandos#ash-equip-item-item).
 ***
 
 ## Dúvidas Frequentes no RPG ❓
