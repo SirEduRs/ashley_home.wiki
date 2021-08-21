@@ -1,4 +1,4 @@
-# Como craftar uma armadura ?
+
 1° Passo (Criando a armadura [1/2]):
 > Escolha a armadura que você deseja criar (Você pode ver as armaduras disponíveis para craft no [ash recipe]).   
 > _OBS: NÃO ESQUEÇA DE OLHAR SE A ARMADURA PERTENCE A SUA CLASSE ! (Você pode ver pelo [ash wiki])._   
