@@ -468,8 +468,12 @@ _Notas_
 
 > Para jogadores vips, podem abrir até 20 box ao mesmo tempo !
 
-### `ash create`
+### `ash create [Tipo de Encantamento]`
 Esse comando é usado para você criar encantamentos para os seus equipamentos.
+
+_Notas_
+> Os tipos de encantamento que você pode criar é: armor e enchant. O tipo _armor_ é para você criar encantamentos para armaduras e o tipo _enchant_ é para armas.   
+> Caso você não escolha o tipo, o encantamento poderá vir armor e enchant aleatoriamente. 
 
 ### `ash jewel`
 Esse comando é usado para você criar joias para você equipar em seu personagem.
@@ -524,6 +528,14 @@ Esse comando é usado para você remover um item da sua lojinha no [ash merchant
 
 ### `ash identifier`
 Esse comando é usado para você identificar uma ?-bollash.
+
+### `ash quest`
+Esse comando é usado para você ver as quests disponíveis.    
+![Quests](https://i.imgur.com/p5xEe49.png)
+
+_Notas_
+> Para pegar alguma quest, basta usar `ash quest <Número>`.   
+> Exemplo: `ash quest one`.
 ***
 
 # ℹ️ Comandos Utility
