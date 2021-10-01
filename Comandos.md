@@ -6,6 +6,7 @@ A seguir está todos os comandos que a Ashley possui atualmente.
 * `[]`: São argumentos opcionais, não precisa ter obrigatoriamente.
 * `👑`: Precisa ter _Vip Member_ para funcionar.
 * `💎`: Precisa ter _Vip Guild_ para funcionar.
+* `🎉`: São comandos de evento, ou seja, precisa está ocorrendo um evento para eles funcionarem.
 ***
 
 
@@ -17,7 +18,7 @@ Esse comando bloqueia a Ashley de usar comandos em determinados canais, usando o
 ### `ash config <função>`
 Esse comando configura alguma das funções da Ashley. Lista de funções:
 * `action_log`: O ActionLog serve para você verificar tudo o que ocorre no seu servidor através de um canal de registro de ações.
-* `member_count`: O Member Count é um recurso que edita o tópico de um canal para a contagem de membros. Exemplo: ![Contador](https://i.imgur.com/JDWByF9.png)
+* `member_count`: O Member Count é um recurso que edita o tópico de um canal para a contagem de membros. Exemplo: ![Contador](https://i.imgur.com/vTML26Z.png)
 * `join_member`: O Join Member é um recurso registra em um canal a entrada de novos membros, quando ele entrou e entre outras coisas.
 * `remove_member`: O Remove Member é um recurso registra em um canal a saída de membros, quando ele saiu e entre outras coisas.
 * `draw_member`: O Sorteio de Membros serve para escolher um dos seus membros para receber prêmios da Ashley, todo aqueles registrados em nossos sistemas vão ter muitas regalias. _OBS: essa função apenas entrará em vigor em servidores com 50 ou mais membros e 10 ou mais membros cadastrados na Ashley._
@@ -60,10 +61,19 @@ Esse comando é usado para você cadastrar o seu servidor na Ashley.
 Esse comando é usado para verificar se você é um humano.
 
 ### `ash teleport`
-Esse comando é usado para você se teletransportar para certas áreas misticas no servidor da Ashley.
+Esse comando é usado para você se teletransportar para certas áreas misticas no servidor da Ashley.   
+_OBS: Você precisará de um Teleport Scroll para se teleportar !_
 
 ### `ash respawn`
 Esse comando é usado para você voltar as áreas normais no servidor da Ashley.
+
+### `ash vote`
+Esse comando é usado para você votar na ashley.   
+> _OBS: Ao votar na Ashley, você ganha vote coins que podem ser trocado por itens._
+
+### 🎉 `ash event`
+Esse comando é usado para você abrir um baú de evento.
+> _OBS: O báu de evento é dropado quando você usar qualquer comando da Ashley, enquanto estiver ocorrendo um evento._
 
 ### `ash lover`
 Esse comando vai te transformar em um lover da Ashley, sendo mencionado para quaisquer novidades da Ashley.
@@ -192,11 +202,24 @@ Esse comando é usado para mostrar todas as informações sobre determinado carg
 ### `ash open`
 Esse comando é usado para abrir os presentes disponíveis no servidor.
 
+### `ash gift <gift>`
+Esse comando é usado para pegar os prêmios do gift card liberado pelo ash open. 
+
+### `ash moon`
+Esse comando é usado para pegar as moon bags disponíveis no servidor.
+
+### `ash pick`
+Esse comando é usado para pegar as figurinhas disponíveis no servidor.
+> OBS: Para ver as suas figurinhas, use o [ash sticker](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-sticker-album).  
+
 ### `ash draw`
 Esse comando é usado para fazer o sorteio de algum membro no servidor.
 
 ### `ash guild_verify`
 Esse comando é usado para verificar a data de registro do servidor na Ashley.
+
+### 🎉 `ash guild warehouse`
+Esse comando é usado para você enviar os itens de evento para a guilda.
 
 ### `ash guild`
 Esse comando é usado para mostrar todos os subcomandos de guild na Ashley.
@@ -209,6 +232,10 @@ Esse comando é usado para mostras as informações sobre um membro.
 ### `ash profile [menção|ID]`
 Esse comando é usado para ver seu perfil na Ashley.
 
+### `ash sticker [album]`
+Esse comando é usado para mostrar os álbuns de figurinha disponiveis.
+> _OBS: Para adquirir uma figurinha de um seguinte álbum, você terá que esperar dropar uma e pegar ela com o comando [ash pick](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-pick)._
+ 
 ### `ash casar <menção|ID>`
 Esse comando é usado para você pedir alguém em casamento.
 
@@ -259,9 +286,14 @@ As moedas são:
 > _OBS VIP: Ao converter os fragmentos de Blessed Ethernya, tanto para reais ou Blessed Ethernya, você receberá ambos._
 
 ### `ash shopping`
-Esse comando é usado para você ver os itens na loja com Blessed Ethernyas.
+Esse comando é usado para você ver os itens disponíveis para compra na loja com Blessed Ethernyas.
 * Para você poder comprar, você teria que usar `ash shopping <quantidade> <item>`.
 * Para você ir para uma certa página da loja, você teria que usar `ash shopping <page>`.
+
+### `ash shop_vote`
+Esse comando é usado para você ver os itens disponíveis para compra na loja com Vote Coins.
+* Para você poder comprar, você teria que usar `ash shop_vote <quantidade> <item>`.
+* Para você ir para uma certa página da loja, você teria que usar `ash shop_vote <page>`.
 
 ### `ash daily`
 Esse comando é usado para mostrar todos os subcomandos do daily.
@@ -340,8 +372,9 @@ Esse comando é usado para você batalhar contra monstros poderosismos.
 ### `ash lower_net`
 Esse comando é usado para você ativar/desativar imagens e gifs do ash batalha.
 
-### `ash wave`
-Esse comando é usado para você batalhar com vários monstros poderosos, um após o outro. Eai, será que aguenta ?
+### `ash wave [extra]`
+Esse comando é usado para você batalhar com vários monstros poderosos, um após o outro. Eai, será que aguenta ?   
+O parâmetro extra é para você ativar o modo wave especial, mas para isso você precisará de um Pass Royal. Exemplo: `ash wave e` ou `ash wave especial`   
 > _OBS: Para usar o `ash wave`, você precisa ter level 26 para cima, para verificar seu level é só usar o comando [ash skill](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-skill-men%C3%A7%C3%A3o)._
 
 ### `ash pvp`
@@ -378,6 +411,9 @@ Esse comando é usado para você ver as receitas dos itens para criar.
 
 ### `ash craft <item>`
 Esse comando é usado para você criar itens. Para ver os itens disponíveis para criação, use o [ash recipe](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-recipe-page).
+
+### `ash wiki <item ou equipamento>`
+Esse comando é usado para você ver a descrição de um item ou equipamento.
 
 ### `ash shop`
 Esse comando é a lojinha da Ashley, compre itens e crafts que você ainda não conseguiu pegar em outros comandos.
@@ -438,7 +474,7 @@ Esse comando é usado para você criar encantamentos para os seus equipamentos.
 ### `ash joia`
 Esse comando é usado para você criar joias para você equipar em seu personagem.
 
-### `ash derreter`
+### `ash melted`
 Esse comando é usado para você derreter artefatos repetidos para criar 2 Melted Artefacts
 > Os artefatos são conseguidos com o comando [ash rifa](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-ticket-123-upgrade-chance)
 
@@ -448,7 +484,7 @@ Esse comando é usado para você vender seus itens para a Ashley.
 ### `ash trade <menção|ID> <Quantidade> <item>`
 Esse comando é usado para a troca de itens com alguém da sua escolha.
 
-### `ash liberar <item selado>`
+### `ash unsealed <item selado>`
 Esse comando é usado para tirar o selamento de itens.
 > Os itens principais que precisam para tirar o selamento são: 1 Melted Artifact ([ash derreter](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-derreter)) e 2 Stones unsealed. ([ash stone](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-stone-123))
 
@@ -460,7 +496,7 @@ Esse comando é usado para você minerar pedras preciosas.
 Esse comando é usado para você fundir seus itens.
 > Você precisa de 3 itens do mesmo para conseguir fundir.
 
-### `ash converter <item>`
+### `ash convert <item>`
 Esse comando é usado para converter um item selado para outro.
 
 ### `ash merchant`
@@ -478,7 +514,7 @@ Esse comando é usado para você comprar um item de alguma lojinha no [ash merch
 ### `ash mr <id da lojinha>`
 Esse comando é usado para você remover um item da sua lojinha no [ash merchant](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-merchant)
 
-### `ash identificar`
+### `ash identifier`
 Esse comando é usado para você identificar uma ?-bollash.
 ***
 
@@ -509,6 +545,7 @@ Esse comando é usado para você ver o top usuários de uma determinada função
 * `top raid` - Top 20 dos usuários com maiores RAIDS do RPG.
 * `top fragment` - Top 20 dos usuários com mais FRAGMENTOS.
 * `top blessed` - Top 20 dos usuários com mais BLESSEDS.
+* 🎉 `top event` - Top 20 das guildas com mais pontos de EVENTO.
 ***
 
 # 👑 Comandos VIP
