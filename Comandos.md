@@ -536,6 +536,14 @@ Esse comando é usado para você ver as quests disponíveis.
 _Notas_
 > Para pegar alguma quest, basta usar `ash quest <Número>`.   
 > Exemplo: `ash quest one`.
+
+### `ash read`
+Esse comando é usado para ler algum grimório.
+[!Read](https://i.imgur.com/9ZP3wBz.png)
+
+_Notas_
+> Para ler algum grimório, basta usar `ash read <Grimorio>`.    
+> Exemplo: `ash read aungen`
 ***
 
 # ℹ️ Comandos Utility
