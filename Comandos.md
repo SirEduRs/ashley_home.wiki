@@ -468,15 +468,21 @@ _Notas_
 
 > Para jogadores vips, podem abrir até 20 box ao mesmo tempo !
 
-### `ash criar`
+### `ash create`
 Esse comando é usado para você criar encantamentos para os seus equipamentos.
 
-### `ash joia`
+### `ash jewel`
 Esse comando é usado para você criar joias para você equipar em seu personagem.
 
 ### `ash melted`
 Esse comando é usado para você derreter artefatos repetidos para criar 2 Melted Artefacts
 > Os artefatos são conseguidos com o comando [ash rifa](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-ticket-123-upgrade-chance)
+
+### `ash broken <Equipamento>`
+Esse comando é usado para você quebrar equipamentos para ganhar fragmentos e essência deles.
+
+### `ash fragrance <Essence>`
+Esse comando é usado para você trocar as essências para alguma jewel referente a classe dela.
 
 ### `ash sell <Quantidade> <item>`
 Esse comando é usado para você vender seus itens para a Ashley.
