@@ -484,6 +484,8 @@ Esse comando é usado para você quebrar equipamentos para ganhar fragmentos e e
 ### `ash fragrance <Essence>`
 Esse comando é usado para você trocar as essências para alguma jewel referente a classe dela.
 
+
+
 ### `ash sell <Quantidade> <item>`
 Esse comando é usado para você vender seus itens para a Ashley.
 
