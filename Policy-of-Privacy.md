@@ -6,9 +6,10 @@
 
   Ao utilizar a Ashley (o "Bot"), você compreende que o serviço pode ser modificado e descontinuado a qualquer momento (Temporariamente ou Permanentemente) sem qualquer aviso prévio. Estão sujeitos(as) a este Termos, Condições de Uso e Política de Privacidade:
 * A) **USUÁRIO(A)**, que direta e efetivamente utiliza a Ashley, a partir de qualquer interação com o bot;
-* B) **REPRESENTANTE DO USUÁRIO(A)**, seu pai, sua mãe ou seu representante legal do(a) USUÁRIO(A) maior ou igual a 13 (treze) anos, que aceita este Termos, Condições de Uso e Política de Privacidade em nome do(a) USUÁRIO(A);
+* B) **REPRESENTANTE DO USUÁRIO(A)**, seu pai, sua mãe ou seu representante legal do(a) USUÁRIO(A) maior ou igual a 13 (treze) anos, que aceita este Termos, Condições de Uso e Política de Privacidade em nome do(a) USUÁRIO(A);   
 
-  Ao usar a Ashley (o "Bot"), vocẽ estará concordando com nossa política e nossas práticas de privacidade demostradas nesse documento. Os desenvolvedores não ficarão responsáveis a quaisquer danos causados em servidores pela Ashley (o "Bot"). Encorajamos o usuário a ler cuidadosamente a presente Política, e a conferir esta página regularmente de forma a rever quaisquer alterações que possam ter sido efetuadas de acordo com os termos desta Política.
+
+Ao usar a Ashley (o "Bot"), vocẽ estará concordando com nossa política e nossas práticas de privacidade demostradas nesse documento. Os desenvolvedores não ficarão responsáveis a quaisquer danos causados em servidores pela Ashley (o "Bot"). Encorajamos o usuário a ler cuidadosamente a presente Política, e a conferir esta página regularmente de forma a rever quaisquer alterações que possam ter sido efetuadas de acordo com os termos desta Política.
 
 ## **Condições de uso do serviço**
 
