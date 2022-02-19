@@ -3,7 +3,7 @@
 ## ℹ [Sobre a Ashley](https://github.com/Ashley-Lab/ashley_home/wiki/Sobre)
 ## 📓 [Iniciando na Ashley](https://github.com/Ashley-Lab/ashley_home/wiki/Iniciando-na-Ashley)
 * [Tutorial RPG ⚔️](https://github.com/SirEduRs/ashley_home/wiki/Iniciando-na-Ashley#tutorial-rpg-%EF%B8%8F)
-** [Como criar uma armadura ?](https://github.com/SirEduRs/ashley_home/wiki/Como-faço-para-criar-uma-armadura-%3F)
+* [Como criar uma armadura ?](https://github.com/SirEduRs/ashley_home/wiki/Como-faço-para-criar-uma-armadura-%3F)
 ## 👑 [Benefícios VIP](https://github.com/Ashley-Lab/ashley_home/wiki/Beneficios-VIP)
 ## <img src="https://i.imgur.com/pfE0KKa.png?1" style="border:20px solid;border-radius:50px;" height="25" width="25"> [Blessed Ethernya](https://github.com/Ashley-Lab/ashley_home/wiki/Blessed-Ethernya)
 ## 🏰 [Lore](https://github.com/Ashley-Lab/ashley_home/wiki/Lore)
